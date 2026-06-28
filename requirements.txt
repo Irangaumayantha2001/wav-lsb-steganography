@@ -1,0 +1,12 @@
+# No external dependencies required.
+# This tool uses only Python standard library modules:
+#   - wave
+#   - struct
+#   - argparse
+#   - os, sys
+#   - collections
+#
+# Python 3.7+ required.
+#
+# For running tests:
+pytest>=7.0
